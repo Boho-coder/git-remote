@@ -5,35 +5,10 @@
 }
 
 
-.container{
-    width: 80%;
-    margin: 0 auto;
-}
-
-.title{
-    width: 100%;
-    margin: 30px auto;
+body{
     display: flex;
     justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
 }
-
-.cards{
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 30px;
-}
-
-.card{
-    width: 100%;
-    padding: 10px;
-    border: 1px solid gray;
-    border-radius: 10px;
-    text-align: center;
-}
-
-.card img{
-    width: 100%;
-    height: auto;
-    border-radius: 10px;
-}
-
